@@ -1,4 +1,4 @@
-// Name: YOUR NAME | Reg No: YOUR-REG-NO
+// Name: Zulkefel | Reg No: 2600004
 import { useRef, useState } from 'react';
 import { useDispatch } from 'react-redux';
 import useNow from '../hooks/useNow';

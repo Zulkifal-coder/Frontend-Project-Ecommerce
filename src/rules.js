@@ -1,4 +1,4 @@
-// Name: YOUR NAME | Reg No: YOUR-REG-NO
+// Name: Zulkefel | Reg No: 2600004
 import { ORDER_COOLDOWN_MINUTES } from './api/config';
 
 // SPECIAL RULE (Cooldown, D = 4):

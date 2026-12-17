@@ -1,4 +1,4 @@
-// Name: YOUR NAME | Reg No: YOUR-REG-NO
+// Name: Zulkefel | Reg No: 2600004
 // C13: every API call shows loading, error with Retry, or the content. Never a blank screen.
 export default function Status({ status, error, onRetry, loadingText = 'Loading...', children }) {
   if (status === 'idle' || status === 'loading') {

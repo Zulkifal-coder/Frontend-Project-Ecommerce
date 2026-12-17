@@ -1,4 +1,4 @@
-// Name: YOUR NAME | Reg No: YOUR-REG-NO
+// Name: Zulkefel | Reg No: 2600004
 import { useEffect, useState } from 'react';
 
 // Custom hook: returns `value` only after it stopped changing for `delay` ms.

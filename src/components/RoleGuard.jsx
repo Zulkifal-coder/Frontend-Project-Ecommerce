@@ -1,4 +1,4 @@
-// Name: YOUR NAME | Reg No: YOUR-REG-NO
+// Name: Zulkefel | Reg No: 2600004
 import { Navigate, Outlet } from 'react-router-dom';
 import { useAuth } from '../context/AuthContext';
 

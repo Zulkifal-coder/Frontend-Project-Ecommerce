@@ -1,4 +1,4 @@
-// Name: YOUR NAME | Reg No: YOUR-REG-NO
+// Name: Zulkefel | Reg No: 2600004
 import { createSlice, createSelector } from '@reduxjs/toolkit';
 import { makeThunk } from './thunkUtils';
 import { cartApi } from '../api/cartApi';

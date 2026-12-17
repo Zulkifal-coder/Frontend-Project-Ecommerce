@@ -1,4 +1,4 @@
-// Name: YOUR NAME | Reg No: YOUR-REG-NO
+// Name: Zulkefel | Reg No: 2600004
 import { useEffect, useState } from 'react';
 
 // Custom hook: like useState, but the value is also saved in localStorage.

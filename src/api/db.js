@@ -1,4 +1,4 @@
-// Name: YOUR NAME | Reg No: YOUR-REG-NO
+// Name: Zulkefel | Reg No: 2600004
 import { DB_KEY, DB_VERSION, FAILURE_RATE, MIN_DELAY, MAX_DELAY } from './config';
 import { ApiError } from './ApiError';
 import { seedData } from './seed';

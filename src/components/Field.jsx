@@ -1,4 +1,4 @@
-// Name: YOUR NAME | Reg No: YOUR-REG-NO
+// Name: Zulkefel | Reg No: 2600004
 // One form field: label + control + error message. Used by every form (C7, C15).
 // `as` can be 'input' (default), 'select' or 'textarea'.
 export default function Field({ id, label, error, hint, as = 'input', children, ...props }) {

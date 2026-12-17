@@ -1,4 +1,4 @@
-// Name: YOUR NAME | Reg No: YOUR-REG-NO
+// Name: Zulkefel | Reg No: 2600004
 // Small helpers that only DISPLAY values. Time rules never use these.
 export const formatRs = (n) => `Rs ${Number(n).toLocaleString('en-US')}`;
 

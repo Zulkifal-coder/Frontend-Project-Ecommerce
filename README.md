@@ -1,7 +1,7 @@
-<!-- Name: YOUR NAME | Reg No: YOUR-REG-NO -->
+<!-- Name: Zulkefel | Reg No: 2600004 -->
 # Souq - online bazaar (CS-301L Final Project)
 
-**Student:** YOUR NAME | **Registration number:** YOUR-REG-NO | **D = 4**
+**Student:** Zulkefel | **Registration number:** 2600004 | **D = 4**
 **GitHub repository:** (paste your link here)
 
 Souq is a frontend-only e-commerce application. Customers browse products, fill a cart

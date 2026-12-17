@@ -1,4 +1,4 @@
-// Name: YOUR NAME | Reg No: YOUR-REG-NO
+// Name: Zulkefel | Reg No: 2600004
 import { Link } from 'react-router-dom';
 import { formatRs } from '../utils/format';
 import { LOW_STOCK_LIMIT } from '../api/config';

@@ -1,4 +1,4 @@
-<!-- Name: YOUR NAME | Reg No: YOUR-REG-NO -->
+<!-- Name: Zulkefel | Reg No: 2600004 -->
 # GitHub issues (user stories) and sprints
 
 Create these as GitHub issues, add them to a Project board with the columns

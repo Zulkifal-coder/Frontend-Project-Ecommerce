@@ -1,4 +1,4 @@
-// Name: YOUR NAME | Reg No: YOUR-REG-NO
+// Name: Zulkefel | Reg No: 2600004
 import { request, resetDb } from './db';
 import { ApiError } from './ApiError';
 import { validateProduct, validateProductServerOnly, hasErrors } from '../validation';

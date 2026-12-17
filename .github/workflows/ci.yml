@@ -1,4 +1,4 @@
-# Name: YOUR NAME | Reg No: YOUR-REG-NO
+# Name: Zulkefel | Reg No: 2600004
 # Runs on every push: install packages, then make sure the project builds.
 name: CI
 on: [push, pull_request]

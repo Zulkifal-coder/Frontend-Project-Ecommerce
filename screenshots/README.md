@@ -1,4 +1,4 @@
-<!-- Name: YOUR NAME | Reg No: YOUR-REG-NO -->
+<!-- Name: Zulkefel | Reg No: 2600004 -->
 # Screenshots to add before submission
 
 Put the PNG files in this folder and link them from the main README.

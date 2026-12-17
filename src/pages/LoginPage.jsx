@@ -1,4 +1,4 @@
-// Name: YOUR NAME | Reg No: YOUR-REG-NO
+// Name: Zulkefel | Reg No: 2600004
 import { useRef, useState } from 'react';
 import { Navigate, useLocation, useNavigate } from 'react-router-dom';
 import { useAuth } from '../context/AuthContext';
@@ -32,7 +32,7 @@ export default function LoginPage() {
       <form className="card login-card" onSubmit={submit} noValidate>
         <h1>Welcome to Souq</h1>
         <p className="muted">Sign in to shop or to manage the store. This is a demo login, no password needed.</p>
-        <Field id="name" label="Your name" value={values.name} onChange={change} error={errors.name} autoComplete="name" />
+        <Field id="name" label="Zulkefel" value={values.name} onChange={change} error={errors.name} autoComplete="name" />
         <Field id="email" label="Email" type="email" value={values.email} onChange={change} error={errors.email} autoComplete="email" />
         <fieldset className="field">
           <legend>Sign in as</legend>

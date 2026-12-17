@@ -1,4 +1,4 @@
-// Name: YOUR NAME | Reg No: YOUR-REG-NO
+// Name: Zulkefel | Reg No: 2600004
 import Modal from './Modal';
 
 // C8: confirmation before a destructive action (we never use window.confirm).

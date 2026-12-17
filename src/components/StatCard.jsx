@@ -1,4 +1,4 @@
-// Name: YOUR NAME | Reg No: YOUR-REG-NO
+// Name: Zulkefel | Reg No: 2600004
 export default function StatCard({ label, value, note }) {
   return (
     <div className="card stat">

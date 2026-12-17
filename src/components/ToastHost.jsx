@@ -1,4 +1,4 @@
-// Name: YOUR NAME | Reg No: YOUR-REG-NO
+// Name: Zulkefel | Reg No: 2600004
 // Shows the toast messages. aria-live makes screen readers read new messages.
 export default function ToastHost({ toasts, onDismiss }) {
   return (

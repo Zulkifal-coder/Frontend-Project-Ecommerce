@@ -1,4 +1,4 @@
-// Name: YOUR NAME | Reg No: YOUR-REG-NO
+// Name: Zulkefel | Reg No: 2600004
 // APP CLOCK. Every time rule in the app must call now() from here,
 // never new Date() directly. Admin buttons move the clock forward.
 const CLOCK_KEY = 'souq-clock';

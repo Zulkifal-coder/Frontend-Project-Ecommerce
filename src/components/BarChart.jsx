@@ -1,4 +1,4 @@
-// Name: YOUR NAME | Reg No: YOUR-REG-NO
+// Name: Zulkefel | Reg No: 2600004
 // A bar chart made only of div elements (no chart library).
 // Bars with a value ABOVE `limit` are highlighted and marked with text (not colour only).
 export default function BarChart({ title, data, limit, formatValue = String }) {

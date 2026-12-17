@@ -1,4 +1,4 @@
-// Name: YOUR NAME | Reg No: YOUR-REG-NO
+// Name: Zulkefel | Reg No: 2600004
 import { CLOCK_START, DAY } from './clock';
 import { FREE_SHIPPING_FROM, SHIPPING_FEE } from './config';
 

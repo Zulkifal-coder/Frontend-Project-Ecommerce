@@ -1,4 +1,4 @@
-// Name: YOUR NAME | Reg No: YOUR-REG-NO
+// Name: Zulkefel | Reg No: 2600004
 import { createAsyncThunk } from '@reduxjs/toolkit';
 
 // Turns an ApiError into a plain object (Redux must only hold plain data).

@@ -1,4 +1,4 @@
-// Name: YOUR NAME | Reg No: YOUR-REG-NO
+// Name: Zulkefel | Reg No: 2600004
 // Validation functions. Each returns an object { fieldName: 'message' }.
 // Empty object = valid. The forms (client) AND the fake API (server) both use them.
 
@@ -30,7 +30,7 @@ export function validateProductServerOnly(v) {
 
 export function validateLogin(v) {
   const e = {};
-  if (String(v.name ?? '').trim().length < 2) e.name = 'Enter your name (at least 2 characters)';
+  if (String(v.name ?? '').trim().length < 2) e.name = 'Enter Zulkefel (at least 2 characters)';
   if (!/^\S+@\S+\.\S+$/.test(String(v.email ?? '').trim())) e.email = 'Enter a valid email like name@example.com';
   if (!['customer', 'admin'].includes(v.role)) e.role = 'Choose a role';
   return e;

@@ -1,4 +1,4 @@
-// Name: YOUR NAME | Reg No: YOUR-REG-NO
+// Name: Zulkefel | Reg No: 2600004
 // All tunable numbers live here so they are easy to change in the viva.
 
 // D = 4  ->  API failure rate 11 %. Set to 1 to make EVERY call fail (examiner test).

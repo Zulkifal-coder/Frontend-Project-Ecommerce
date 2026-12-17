@@ -1,4 +1,4 @@
-// Name: YOUR NAME | Reg No: YOUR-REG-NO
+// Name: Zulkefel | Reg No: 2600004
 import { configureStore } from '@reduxjs/toolkit';
 import products from './productsSlice';
 import categories from './categoriesSlice';

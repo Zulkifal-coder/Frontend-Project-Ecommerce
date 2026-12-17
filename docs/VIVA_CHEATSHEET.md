@@ -1,4 +1,4 @@
-<!-- Name: YOUR NAME | Reg No: YOUR-REG-NO -->
+<!-- Name: Zulkefel | Reg No: 2600004 -->
 # Viva cheat sheet: where is everything?
 
 You must be able to explain every file. Read the code once from top to bottom before the viva.

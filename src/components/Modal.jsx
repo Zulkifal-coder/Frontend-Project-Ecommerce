@@ -1,4 +1,4 @@
-// Name: YOUR NAME | Reg No: YOUR-REG-NO
+// Name: Zulkefel | Reg No: 2600004
 import { useEffect, useRef } from 'react';
 
 // Accessible modal (C8, C15): Esc closes it, focus moves inside and goes
