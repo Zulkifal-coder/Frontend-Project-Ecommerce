@@ -1,0 +1,16 @@
+/* Name: YOUR NAME | Reg No: YOUR-REG-NO */
+:root {
+  --bg: #f3f5f4;
+  --surface: #ffffff;
+  --text: #13201c;
+  --muted: #5b6b65;
+  --border: #d8dfdc;
+  --primary: #0b6e5f;
+  --primary-text: #ffffff;
+  --accent: #e8a317;
+  --danger: #b3261e;
+  --danger-bg: #fdeceb;
+  --ok: #1b7a3d;
+  --focus: #1456d9;
+}
+body { margin: 0; background: var(--bg); color: var(--text); font-family: 'Segoe UI', system-ui, sans-serif; }
