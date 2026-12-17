@@ -7,6 +7,7 @@ import { ThemeProvider } from './context/ThemeContext';
 import { ToastProvider } from './context/ToastContext';
 import LoginPage from './pages/LoginPage';
 import ShopPage from './pages/ShopPage';
+import ProductDetailsPage from './pages/ProductDetailsPage';
 import ForbiddenPage from './pages/ForbiddenPage';
 import NotFoundPage from './pages/NotFoundPage';
 import Layout from './components/Layout';
@@ -25,6 +26,7 @@ export default function App() {
                 <Route element={<Layout />}>
                   <Route element={<ProtectedRoute />}>
                     <Route path="/" element={<ShopPage />} />
+                    <Route path="/products/:id" element={<ProductDetailsPage />} />
                     <Route path="/forbidden" element={<ForbiddenPage />} />
                     {/* Admin-only pages are added here in later commits */}
                     <Route element={<RoleGuard roles={['admin']} />} />
