@@ -92,3 +92,20 @@ a { color: var(--primary); }
   .nav-menu { display: none; position: absolute; top: 100%; left: 0; right: 0; background: var(--surface); border-bottom: 1px solid var(--border); padding: 1rem; flex-direction: column; align-items: flex-start; }
   .nav-menu.is-open { display: flex; }
 }
+
+.row { display: flex; gap: .6rem; flex-wrap: wrap; align-items: center; }
+.row.end { justify-content: flex-end; }
+
+.modal-backdrop { position: fixed; inset: 0; background: rgba(0,0,0,.5); display: grid; place-items: center; padding: 1rem; z-index: 50; }
+.modal { width: 100%; max-width: 440px; }
+
+.status { display: flex; flex-direction: column; align-items: center; gap: .6rem; padding: 2rem 1rem; text-align: center; color: var(--muted); }
+.status-error { color: var(--danger); background: var(--danger-bg); border-radius: 10px; }
+.spinner { width: 1.2rem; height: 1.2rem; border: 3px solid var(--border); border-top-color: var(--primary); border-radius: 50%; display: inline-block; animation: spin .8s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .spinner { animation-duration: 3s; } }
+
+.empty { text-align: center; padding: 2rem 1rem; }
+.pagination { display: flex; gap: .4rem; flex-wrap: wrap; justify-content: center; margin-top: 1.25rem; }
+
+.admin-toolbar { display: flex; gap: .6rem; flex-wrap: wrap; align-items: center; padding: .5rem 1rem; background: var(--bg); border-bottom: 1px dashed var(--border); font-size: .9rem; }

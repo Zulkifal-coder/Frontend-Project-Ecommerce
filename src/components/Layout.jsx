@@ -5,6 +5,7 @@ import { useDispatch, useSelector } from 'react-redux';
 import { useAuth } from '../context/AuthContext';
 import { fetchCart } from '../store/cartSlice';
 import Navbar from './Navbar';
+import AdminToolbar from './AdminToolbar';
 
 // Wraps every page. The navbar only shows when somebody is logged in.
 export default function Layout() {
@@ -20,6 +21,7 @@ export default function Layout() {
   return (
     <>
       {user && <Navbar />}
+      {user?.role === 'admin' && <AdminToolbar />}
       <Outlet />
     </>
   );
