@@ -6,6 +6,11 @@ import { AuthProvider, useAuth } from './context/AuthContext';
 import { ThemeProvider } from './context/ThemeContext';
 import { ToastProvider } from './context/ToastContext';
 import LoginPage from './pages/LoginPage';
+import ForbiddenPage from './pages/ForbiddenPage';
+import NotFoundPage from './pages/NotFoundPage';
+import Layout from './components/Layout';
+import ProtectedRoute from './components/ProtectedRoute';
+import RoleGuard from './components/RoleGuard';
 
 // Temporary home page, replaced by the real shop in a later commit.
 function Home() {
@@ -27,7 +32,17 @@ export default function App() {
             <BrowserRouter>
               <Routes>
                 <Route path="/login" element={<LoginPage />} />
-                <Route path="*" element={<Home />} />
+                <Route element={<Layout />}>
+                  <Route element={<ProtectedRoute />}>
+                    <Route path="/" element={<Home />} />
+                    <Route path="/forbidden" element={<ForbiddenPage />} />
+                    {/* Admin-only pages are added here in later commits */}
+                    <Route element={<RoleGuard roles={['admin']} />} />
+                    {/* Customer-only pages are added here in later commits */}
+                    <Route element={<RoleGuard roles={['customer']} />} />
+                  </Route>
+                  <Route path="*" element={<NotFoundPage />} />
+                </Route>
               </Routes>
             </BrowserRouter>
           </ToastProvider>

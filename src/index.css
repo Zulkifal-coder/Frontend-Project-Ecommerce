@@ -72,3 +72,23 @@ a { color: var(--primary); }
 .toast-success { border-color: var(--ok); }
 .toast-text { flex: 1; }
 .toast-close { background: none; border: 0; font-size: 1.3rem; color: var(--muted); cursor: pointer; }
+
+.narrow { max-width: 520px; }
+.center { text-align: center; }
+
+.navbar { background: var(--surface); border-bottom: 1px solid var(--border); position: sticky; top: 0; z-index: 20; }
+.navbar-inner { max-width: 1100px; margin: 0 auto; padding: .6rem 1rem; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+.brand { font-size: 1.4rem; font-weight: 800; letter-spacing: .5px; color: var(--primary); text-decoration: none; }
+.nav-menu { display: flex; align-items: center; gap: .9rem; flex-wrap: wrap; }
+.nav-menu a { color: var(--text); text-decoration: none; padding: .3rem .1rem; border-bottom: 2px solid transparent; }
+.nav-menu a.active { border-bottom-color: var(--accent); font-weight: 600; }
+.nav-toggle { display: none; }
+.nav-user { color: var(--muted); font-size: .9rem; }
+.role-tag { background: var(--bg); border: 1px solid var(--border); border-radius: 999px; padding: 0 .5rem; font-size: .75rem; }
+.badge { background: var(--accent); color: #1b1300; border-radius: 999px; padding: 0 .45rem; margin-left: .3rem; font-size: .75rem; font-weight: 700; }
+
+@media (max-width: 820px) { /* C14: menu collapses on a phone */
+  .nav-toggle { display: inline-flex; }
+  .nav-menu { display: none; position: absolute; top: 100%; left: 0; right: 0; background: var(--surface); border-bottom: 1px solid var(--border); padding: 1rem; flex-direction: column; align-items: flex-start; }
+  .nav-menu.is-open { display: flex; }
+}
