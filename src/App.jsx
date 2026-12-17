@@ -15,6 +15,7 @@ import CategoryDetailsPage from './pages/CategoryDetailsPage';
 import CartPage from './pages/CartPage';
 import OrdersPage from './pages/OrdersPage';
 import OrderDetailsPage from './pages/OrderDetailsPage';
+import DashboardPage from './pages/DashboardPage';
 import ForbiddenPage from './pages/ForbiddenPage';
 import NotFoundPage from './pages/NotFoundPage';
 import Layout from './components/Layout';
@@ -42,6 +43,7 @@ export default function App() {
                     {/* Admin-only pages are added here in later commits */}
                     <Route element={<RoleGuard roles={['admin']} />}>
                       <Route path="/admin/products" element={<ManageProductsPage />} />
+                      <Route path="/admin/dashboard" element={<DashboardPage />} />
                       <Route path="/admin/products/new" element={<ProductFormPage />} />
                       <Route path="/admin/products/:id/edit" element={<ProductFormPage />} />
                     </Route>
