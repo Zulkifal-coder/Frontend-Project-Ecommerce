@@ -8,6 +8,8 @@ import { ToastProvider } from './context/ToastContext';
 import LoginPage from './pages/LoginPage';
 import ShopPage from './pages/ShopPage';
 import ProductDetailsPage from './pages/ProductDetailsPage';
+import ProductFormPage from './pages/ProductFormPage';
+import ManageProductsPage from './pages/ManageProductsPage';
 import ForbiddenPage from './pages/ForbiddenPage';
 import NotFoundPage from './pages/NotFoundPage';
 import Layout from './components/Layout';
@@ -29,7 +31,11 @@ export default function App() {
                     <Route path="/products/:id" element={<ProductDetailsPage />} />
                     <Route path="/forbidden" element={<ForbiddenPage />} />
                     {/* Admin-only pages are added here in later commits */}
-                    <Route element={<RoleGuard roles={['admin']} />} />
+                    <Route element={<RoleGuard roles={['admin']} />}>
+                      <Route path="/admin/products" element={<ManageProductsPage />} />
+                      <Route path="/admin/products/new" element={<ProductFormPage />} />
+                      <Route path="/admin/products/:id/edit" element={<ProductFormPage />} />
+                    </Route>
                     {/* Customer-only pages are added here in later commits */}
                     <Route element={<RoleGuard roles={['customer']} />} />
                   </Route>
